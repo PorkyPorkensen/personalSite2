@@ -2,6 +2,7 @@ import { type JSX } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import SectionHeading from './SectionHeading'
 import selfie2 from '../../images/selfie2.png'
+import awsCertBadge from '../../images/cert.png'
 import awsIcon from '../../images/stack icons/aws.webp'
 import cssIcon from '../../images/stack icons/css.png'
 import githubIcon from '../../images/stack icons/github.webp'
@@ -63,6 +64,26 @@ export default function AboutSection(): JSX.Element {
                 My background mixes commerce, customer-facing work, and self-directed development, which shapes how I think about users, clarity, and product flow.
               </p>
             </div>
+
+            <a
+              className="story-cert-card"
+              href="https://www.credly.com/badges/c7075efa-6acd-4c42-b02b-561fc1222a8f/public_url"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Verify AWS Certified Developer – Associate on Credly"
+            >
+              <img
+                src={awsCertBadge}
+                alt="AWS Certified Developer – Associate badge"
+                className="story-cert-badge"
+              />
+              <span className="story-cert-copy">
+                <span className="story-cert-eyebrow">Certification</span>
+                <span className="story-cert-title">AWS Certified Developer – Associate</span>
+                <span className="story-cert-meta">Amazon Web Services · DVA-C02</span>
+                <span className="story-cert-link">Verify on Credly →</span>
+              </span>
+            </a>
           </div>
         </div>
 
