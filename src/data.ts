@@ -6,10 +6,20 @@ import morecoinImg from "./images/mc.png";
 import cqImg from "./images/cq.png";
 import sportPic from "./images/ss2.png";
 import lkPic from "./images/LK.png";
+import keepsafeImg from "./images/kslarge.png";
 
 export const projects = [
   {
     id: 0,
+    name: "Keepsafe",
+    image: keepsafeImg, // Replace with actual project image
+    short: "My First AWS Application, built for users to store bookmarks for their favorite websites securely",
+    details: "serverless bookmark manager that lets users create an account, sign in, and save, edit, delete, search, and organize website links by category with Cognito authentication.",
+    stack: ["AWS", "React", "Node.js", "Lambda", "S3", "DynamoDB", "API Gateway", "Cloudfront", "Cognito"],
+    url: "https://bookmarks.awscourse1.click/",
+  },
+  {
+    id: 1,
     name: "TCGTracker",
     image: tcgImg, // Replace with actual project image
     short: "Full-stack Web App for Pokémon TCG collectors to get info on cards and manage collections",
@@ -18,7 +28,7 @@ export const projects = [
     url: "https://www.tcgtracker.ca/",
   },  
   {
-    id: 1,
+    id: 2,
     name: "The Lantern Keeper",
     image: lkPic, // Replace with actual project image
     short: "Fantasy-themed Chat bot for Dungeons and Dragons players to generate new characters.",
@@ -26,7 +36,7 @@ export const projects = [
     stack: ["Groq", "NoSQL", "TypeScript", "Vite","Node.js", "Express", "Firebase", "CSS", "LLM",],
     url: "https://lantern-keeper-yqzo.vercel.app/",
   },    {
-    id: 2,
+    id: 3,
     name: "SportSync",
     image: sportPic, // Replace with actual project image
     short: "Web App for Sports enthusiasts to check current games, player stats and news from the big 4 sports leagues",
@@ -35,7 +45,7 @@ export const projects = [
     url: "https://www.sportsync.cc/",
   },
 {
-    id: 3,
+    id: 4,
     name: "BurgerBros Restaurant",
     image: burgerImg, // Replace with actual project image
     short: "Full-stack website for a burger restaurant.",
@@ -44,7 +54,7 @@ export const projects = [
     url: 'https://burgerbros-site.vercel.app/',
   },
   {
-    id: 4,
+    id: 5,
     name: "SOLScanner",
     image: SSImg, // Replace with actual project image
     short: "Wallet Lookup and Memecoin Viewer for the Solana Blockchain",
@@ -52,15 +62,6 @@ export const projects = [
     stack: ["JavaScript", "React", "Node.js", "Express", "RESTful API", "CSS", "Helius API", ],
     url: 'https://sl-frontend-psi.vercel.app/',
 
-  },
-  {
-    id: 5,
-    name: "League of Random",
-    image: lorImg, // Replace with actual project image
-    short: "Random Champion and Build Generator for League of Legends",
-    details: "Simple web app for generating random League of Legends champions and builds. Features include champion selection and build randomization with user input.",
-    stack: ["Typescript", "React", "Express", "RESTful API", "CSS", "LOL API", ],
-    url: 'https://leagueofrandom-dusky.vercel.app/',
   },
   {
     id: 6,
@@ -71,8 +72,17 @@ export const projects = [
     stack: ["JavaScript", "React", "CSS", "Animate On Scroll" ],
     url: 'https://more-coin.vercel.app/', 
   },
-    {
+  {
     id: 7,
+    name: "League of Random",
+    image: lorImg, // Replace with actual project image
+    short: "Random Champion and Build Generator for League of Legends",
+    details: "Simple web app for generating random League of Legends champions and builds. Features include champion selection and build randomization with user input.",
+    stack: ["Typescript", "React", "Express", "RESTful API", "CSS", "LOL API", ],
+    url: 'https://leagueofrandom-dusky.vercel.app/',
+  },
+    {
+    id: 8,
     name: "Crossing Quizzes",
     image: cqImg, // Replace with actual project image
     short: "Crossing Quizzes - A Quiz App for Animal Crossing Fans",

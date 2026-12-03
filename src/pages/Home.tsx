@@ -1,6 +1,7 @@
 import { type CSSProperties, type JSX, useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Link, useLocation } from 'react-router-dom'
+import keepsafeShowcase from '../images/ksShowcase.png'
 import lanternShowcase from '../images/lanternSHOWCASE.png'
 import sportsShowcase from '../images/sportsSHOWCASE.png'
 import solScannerShowcase from '../images/SSSHOWCASE.png'
@@ -14,6 +15,10 @@ import ProjectGrid from '../components/story/ProjectGrid'
 import SectionHeading from '../components/story/SectionHeading'
 
 const showcaseSlides = [
+  {
+    image: keepsafeShowcase,
+    alt: 'Keepsafe bookmark manager preview'
+  },
   {
     image: tcgShowcase,
     alt: 'TCGTracker collection analytics preview'
@@ -209,6 +214,26 @@ export default function Home(): JSX.Element {
       </section>
 
       <AboutSection />
+
+      <section id="ai" className="story-section story-section-ai">
+        <div className="story-section-surface story-section-inner">
+          <SectionHeading
+            eyebrow="AI & Development"
+            title="My Stance on AI"
+            copy="How I feel about the use of AI tools in web development"
+          />
+          <div className="story-about-text">
+            <p>
+              Long story short, I do employ the help of AI models to assist me in my coding. HOWEVER, I play by a few rules when using these very powerful tools. I do NOT let the models implement any code, or use any SDKs in which I am unfamiliar with or could not explain myself clearly. I DO use it for building boilerplate, creating test objects, and ensuring my code is up to accessibility standards.
+              <br />
+              <br />
+              
+I am still a relatively new developer, and do not want to hamper my learning journey by using this very powerful tool to complete tasks I would be unable to do on my own. 
+
+            </p>
+          </div>
+        </div>
+      </section>
 
       <section id="portfolio" className="story-section story-section-portfolio">
         <div className="story-section-surface story-section-inner">

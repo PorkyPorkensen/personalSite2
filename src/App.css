@@ -1014,6 +1014,7 @@ justify-content: center;
 }
 
 .story-section-about,
+.story-section-ai,
 .story-section-portfolio,
 .story-section-contact {
 	scroll-snap-align: start;
@@ -1461,3 +1462,14 @@ justify-content: center;
 	}
 }
 
+.story-section-ai {
+	min-height: auto;
+	padding-block: clamp(2.5rem, 6vw, 4rem);
+}
+
+.story-section-ai .story-section-surface {
+	position: relative;
+	top: auto;
+	min-height: 0;
+	align-content: start;
+}
