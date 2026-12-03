@@ -14,7 +14,7 @@ export const projects = [
     name: "Keepsafe",
     image: keepsafeImg, // Replace with actual project image
     short: "My First AWS Application, built for users to store bookmarks for their favorite websites securely",
-    details: "serverless bookmark manager that lets users create an account, sign in, and save, edit, delete, search, and organize website links by category with Cognito authentication.",
+    details: "Keepsake is a serverless bookmark manager that lets users create an account, sign in, and save, edit, delete, search, and organize website links by category. It combines a React frontend hosted on Amazon S3 and CloudFront with Cognito authentication, an API Gateway HTTP API, Node.js Lambda functions, and per-user DynamoDB storage. Route 53 and AWS Certificate Manager provide its custom HTTPS domain, while CodePipeline and CodeBuild automate frontend testing and deployment; CloudWatch and SNS support monitoring.",
     stack: ["AWS", "React", "Node.js", "Lambda", "S3", "DynamoDB", "API Gateway", "Cloudfront", "Cognito"],
     url: "https://bookmarks.awscourse1.click/",
   },
