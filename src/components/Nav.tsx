@@ -6,6 +6,7 @@ import navLogo from '../images/mvlogo1.png'
 const navItems = [
   { to: '/#home', label: 'Home' },
   { to: '/#about', label: 'About' },
+  { to: '/#ai', label: 'My Stance on AI' },
   { to: '/#portfolio', label: 'Portfolio' },
   { to: '/#contact', label: 'Contact' }
 ] as const
