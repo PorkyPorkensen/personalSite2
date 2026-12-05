@@ -227,7 +227,7 @@ export default function Home(): JSX.Element {
               Long story short, I do employ the help of AI models to assist me in my coding. HOWEVER, I play by a few rules when using these very powerful tools. I do NOT let the models implement any code, or use any SDKs in which I am unfamiliar with or could not explain myself clearly. I DO use it for building boilerplate, creating test objects, and ensuring my code is up to accessibility standards.
               <br />
               <br />   
-              I am still a relatively new developer, and do not want to hamper my learning journey by using this very powerful tool to complete tasks I would be unable to do on my own. 
+               I am still a relatively new developer, and do not want to hamper my learning journey by using this very powerful tool to complete tasks I would be unable to do on my own. 
 
             </p>
           </div>
