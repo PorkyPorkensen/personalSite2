@@ -23,7 +23,7 @@ export const projects = [
     name: "TCGTracker",
     image: tcgImg, // Replace with actual project image
     short: "Full-stack Web App for Pokémon TCG collectors to get info on cards and manage collections",
-    details: "A full-stack website for Pokémon TCG collectors to get info on cards and manage collections. Features include card sale searching using both eBay and PokemonTCG API, collection management, and user authentication.",
+    details: "A full-stack website for Pokémon TCG collectors to get info on cards and manage collections. Features include card sale searching using both eBay and PokemonTCG API, collection management, and user authentication. ",
     stack: ["Typescript", "React", "Node.js", "Express", "Firebase", "CSS", "eBay API", "PokemonTCG API",],
     url: "https://www.tcgtracker.ca/",
   },
