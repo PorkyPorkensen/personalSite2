@@ -26,24 +26,25 @@ export const projects = [
     details: "A full-stack website for Pokémon TCG collectors to get info on cards and manage collections. Features include card sale searching using both eBay and PokemonTCG API, collection management, and user authentication.",
     stack: ["Typescript", "React", "Node.js", "Express", "Firebase", "CSS", "eBay API", "PokemonTCG API",],
     url: "https://www.tcgtracker.ca/",
-  },  
+  },
   {
     id: 2,
+    name: "SportSync",
+    image: sportPic, // Replace with actual project image
+    short: "SportSync is a free sports hub for live scores, standings, and player stats across the NFL, NBA, NHL, and MLB with daily game predictions that let you pick winners and track your accuracy.",
+    details: "SportSync keeps you close to the game across the NFL, NBA, NHL, and MLB, all in one clean, fast app. Follow live scores and game details, browse up-to-date standings, and dive into team and player stats for every league. Sign in to make daily Predictions. Pick the winners of up to three of today's games before kickoff, then watch your results and accuracy build as games wrap up. Available on the web at sportsync.cc, with light and dark themes and a mobile-friendly design.",
+    stack: ["AWS", "PostgreSQL", "React", "TailwindCSS","Node.js", "Express", "Firebase", "CSS", "ESPN API",],
+    url: "https://www.sportsync.cc/",
+  },  
+  {
+    id: 3,
     name: "The Lantern Keeper",
     image: lkPic, // Replace with actual project image
     short: "Fantasy-themed Chat bot for Dungeons and Dragons players to generate new characters.",
     details: "A fantasy-themed chat bot designed for Dungeons and Dragons players to generate new characters. Features include character attribute creation and rich background storytelling. Users can input character preferences, and the bot will generate a unique, savable character profile complete with attributes, backstory, and potential plot hooks for their D&D campaigns.",
     stack: ["Groq", "NoSQL", "TypeScript", "Vite","Node.js", "Express", "Firebase", "CSS", "LLM",],
     url: "https://lantern-keeper-yqzo.vercel.app/",
-  },    {
-    id: 3,
-    name: "SportSync",
-    image: sportPic, // Replace with actual project image
-    short: "Web App for Sports enthusiasts to check current games, player stats and news from the big 4 sports leagues",
-    details: "My first venture into AWS and my first Solo PostgreSQL project. A full-stack web app for sports enthusiasts to check current NFL/NHL/NBA/MLB games, player stats, news and playoff bracket creation. Features include live game updates, team statistics, news articles, and a leaderboard for user-generated playoff brackets.",
-    stack: ["AWS", "PostgreSQL", "React", "TailwindCSS","Node.js", "Express", "Firebase", "CSS", "ESPN API",],
-    url: "https://www.sportsync.cc/",
-  },
+  },    
 {
     id: 4,
     name: "BurgerBros Restaurant",

@@ -16,6 +16,10 @@ import SectionHeading from '../components/story/SectionHeading'
 
 const showcaseSlides = [
   {
+    image: sportsShowcase,
+    alt: 'SportSync dashboard preview'
+  },
+  {
     image: keepsafeShowcase,
     alt: 'Keepsafe bookmark manager preview'
   },
@@ -31,10 +35,7 @@ const showcaseSlides = [
     image: lanternShowcase,
     alt: 'The Lantern Keeper interface preview'
   },
-  {
-    image: sportsShowcase,
-    alt: 'SportSync dashboard preview'
-  }
+
 ] as const
 
 export default function Home(): JSX.Element {
